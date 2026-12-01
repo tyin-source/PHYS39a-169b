@@ -147,9 +147,10 @@ One row per action. Link the saved file, figure, code checkpoint, or note, state
 principal result, and record any departure from the procedure.
 
 Commit hashes in this table, in section 5, and in the run metadata (`_meta.txt`) refer to
-the team's original working repository, where the runs and the analysis were made. This
-repository holds the same sketch, GUI, data, analysis code, and figures; the code
-checkpoint for the A5 figures and results is commit `0a1c1be` of this repository.
+the original working repository (`tyin-source/__Lab_Module_8__`), where the runs and the analysis
+were made. The A5 figures and results were frozen at commit `0a1c1be` of
+`tyin-source/Lab_Module_8`; the final analysis (C6/F1) is frozen in this repository, at the commit
+cited in `docs/assessments/F1_Yin_writeup.pdf`.
 
 | Step | Action | Evidence (file, figure, commit) | Principal result | Departures |
 | --- | --- | --- | --- | --- |
