@@ -55,8 +55,10 @@ probes, dividers, and inputs.
   channel for each one-second record and converts resistance to temperature with the β equation,
   $1/T=1/T_0+\beta^{-1}\ln(R/R_0)$. Averaging reduces random noise as $1/\sqrt{N}$ (Module 1):
   the record-to-record noise is ±0.01–0.02 °C (Module 7). In still air the six channels agreed
-  within 0.94 °C without corrections (Module 7); a constant offset does not affect amplitudes or
-  phases. One thermistor sits in the TEC base (the feedback sensor); T1–T5 sit in holes at
+  within 0.94 °C (Module 7), so the instructor waived the hot-water common bath and no correction
+  coefficients are applied; a constant offset does not affect amplitudes or phases. The sensor
+  map was validated by unplugging each probe in turn: only its own column read `nan` (Module 8
+  notes, §2). One thermistor sits in the TEC base (the feedback sensor); T1–T5 sit in holes at
   $x$ = 0, 2.4, 5.0, 7.6, 10.2 cm from the first hole, held by painter's tape, ±1.3 mm (half the
   hole diameter, because the bead's position inside the hole is unknown).
 - **Actuation (Modules 1–4).** Arduino pins 9 and 10 produce 490 Hz PWM (measured 484 Hz on the

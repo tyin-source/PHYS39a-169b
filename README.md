@@ -20,6 +20,18 @@ method), which also holds the final thermal-transport analysis (C6/F1); Modules 
 
 Each module folder keeps its own README with its commands, run from inside that folder.
 
+**Hardware assumptions (Modules 4–8 setup).** Arduino Uno; six NTC thermistors (TDK
+B57861S0104F040, 100 kΩ at 25 °C, B = 4540 K) in 100 kΩ dividers on A0–A5 (A0 in the TEC base,
+A1–A5 = rod T1–T5); BTS7960 H-bridge driven from pins 9 (heat) and 10 (cool); Laird
+CP14-127-045 TEC with a normally closed thermal switch (about 70 °C) in series; 12 V supply with
+a 10 A limit; liquid heat exchanger (pump and fans) under the TEC, foam insulation around it;
+6061-T6 rod, d = 12.70 mm, standing vertically on the TEC, rod thermistors in holes 1, 3, 5, 6, 7
+(x = 0, 2.4, 5.0, 7.6, 10.2 cm, ±1.3 mm). The record format is in `data/module_08/README.md`.
+
+**Dependencies.** Python 3 with `requirements.txt` (numpy, scipy, matplotlib, pyserial,
+PySide6, pyqtgraph); Arduino IDE for the sketch; to rebuild the PDFs, pandoc and XeLaTeX
+(TeX Live with the `metropolis` beamer theme and `revtex4-2`) and the DejaVu fonts.
+
 **Final deliverables (F1).**
 
 | What | Path |
@@ -29,6 +41,10 @@ Each module folder keeps its own README with its commands, run from inside that 
 | Slides (source / PDF) | `docs/assessments/f1_slides/F1_slides.tex` / `docs/assessments/F1_Yin_slides.pdf` |
 | Final parameter table, error budget | `data/module_08/analysis/final_parameters.csv`, `final_mc_budget.csv` |
 | Reproduce every number and figure | commands in the write-up, Section 9, and in "How to run" below |
+
+`F1_Yin_writeup.pdf` and `F1_Yin_slides.pdf` are the submitted files. They are byte-identical copies
+of the build outputs `final_thermal_transport_analysis.pdf` and `f1_slides/F1_slides.pdf`, made by
+`tools/finalize_f1.py`, which also fills in the cited commit.
 
 ---
 
