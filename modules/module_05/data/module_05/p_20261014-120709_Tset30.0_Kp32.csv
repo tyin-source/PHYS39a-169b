@@ -1,0 +1,5 @@
+time_s,temperature_C,setpoint_C,Kp,error_C,u,pwm_cmd,dir_cmd,saturated,pwm_arduino,heat_cool,safety_shutdown,control_on
+3076.65,29.480,30.00,32,0.520,0.000,0,HEAT,0,17,1,0,0
+3077.72,29.480,30.00,32,0.520,0.000,0,HEAT,0,0,1,0,0
+3078.79,29.460,30.00,32,0.540,0.000,0,HEAT,0,0,1,0,0
+3079.85,29.360,30.00,32,0.640,20.480,20,HEAT,0,0,1,0,1
