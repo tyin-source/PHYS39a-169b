@@ -45,8 +45,7 @@ output and figure byte for byte; Arduino IDE for the sketch; to rebuild the PDFs
 
 `F1_Yin_writeup.pdf` and `F1_Yin_slides.pdf` are the submitted files. They are byte-identical copies
 of the build outputs `final_thermal_transport_analysis.pdf` and `f1_slides/F1_slides.pdf`, made by
-`tools/finalize_f1.py`, which also fills in the cited commit. That commit, `499d320`, is tagged
-`f1-frozen-analysis` (final analysis completed).
+`tools/finalize_f1.py`, which also fills in the cited commit.
 
 ---
 
