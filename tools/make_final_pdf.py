@@ -19,10 +19,10 @@ SRC = REPO / "docs" / "assessments" / "final_thermal_transport_analysis.md"
 OUT_DIR = SRC.parent
 TEX = OUT_DIR / "final_thermal_transport_analysis.tex"
 
-WIDTHS = {"final_apparatus_chain.png": "95%", "final_apparatus_photo.png": "62%",
-          "final_instrument_history.png": "88%", "control_s18_3_7_comparison_groups.png": "66%",
-          "final_production_record.png": "100%", "angstrom_p300_fits.png": "68%",
-          "a5_fig3_spatial_fits.png": "80%", "final_k_h_mc.png": "82%",
+WIDTHS = {"final_apparatus_chain.png": "100%", "final_apparatus_photo.png": "80%",
+          "final_instrument_history.png": "100%", "control_s18_3_7_comparison_groups.png": "100%",
+          "final_production_record.png": "100%", "angstrom_p300_fits.png": "100%",
+          "a5_fig3_spatial_fits.png": "100%", "final_k_h_mc.png": "100%",
           "a5_fig4_integrated_comparison.png": "100%"}
 
 HEADER = r"""

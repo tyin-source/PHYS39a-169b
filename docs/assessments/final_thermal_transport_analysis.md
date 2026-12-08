@@ -319,9 +319,13 @@ enter $\kappa$ or $\nu$. The tip correction also grows with period (below) but s
 T5, against a 26 % rise in $B_5/B_1$: the change with period is the physics of the wave, not an
 artefact of the finite rod.
 
-**Frequency consistency.** $\kappa$ is independent of period, as it must be: at fixed positions
-the five values are 7.47–7.54 × 10⁻⁵ m²/s, $\chi^2$ = 2.5 for 4 dof. $\nu$ is not: 3.2 ± 0.4
-(100 s) and 2.25 ± 0.13 (200 s) against 1.87–2.04 at 300–500 s. At 100 s $q$ and $q'$ differ by
+**Frequency consistency.** $\kappa$ is independent of period, as it must be. Fitted with
+statistical weights at the nominal positions (the fits that the Monte Carlo of Section 4 repeats
+with drawn positions), the five values are 7.47–7.54 × 10⁻⁵ m²/s, $\chi^2$ = 2.5 for 4 dof.
+Table 1 also weights each point by the ±1.3 mm position term, which moves $\kappa$ by at most
+1.7 % and $\nu$ by at most 10 %, within its uncertainties. With statistical weights, $\nu$ is
+not independent of period: 3.2 ± 0.4 (100 s) and 2.25 ± 0.13 (200 s) against 1.87–2.04 at
+300–500 s. At 100 s $q$ and $q'$ differ by
 only 5 %, so $\nu$ is a small difference of two large numbers: a 1 s difference between the time
 constants of two probes shifts one phase by $\omega\cdot1\ \mathrm{s}$ = 0.063 rad, which changes
 $q'$ by 2.5 % and $\nu$ by about 50 % but $\kappa$ by only 2 %. The excess is counted in the

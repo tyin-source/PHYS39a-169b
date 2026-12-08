@@ -28,8 +28,9 @@ a 10 A limit; liquid heat exchanger (pump and fans) under the TEC, foam insulati
 6061-T6 rod, d = 12.70 mm, standing vertically on the TEC, rod thermistors in holes 1, 3, 5, 6, 7
 (x = 0, 2.4, 5.0, 7.6, 10.2 cm, ±1.3 mm). The record format is in `data/module_08/README.md`.
 
-**Dependencies.** Python 3 with `requirements.txt` (numpy, scipy, matplotlib, pyserial,
-PySide6, pyqtgraph); Arduino IDE for the sketch; to rebuild the PDFs, pandoc and XeLaTeX
+**Dependencies.** Python 3.13 with the pinned versions in `requirements.txt` (numpy, scipy,
+matplotlib, pyserial, PySide6, pyqtgraph), with which a fresh clone reproduced every analysis
+output and figure byte for byte; Arduino IDE for the sketch; to rebuild the PDFs, pandoc and XeLaTeX
 (TeX Live with the `metropolis` beamer theme and `revtex4-2`) and the DejaVu fonts.
 
 **Final deliverables (F1).**
@@ -44,7 +45,8 @@ PySide6, pyqtgraph); Arduino IDE for the sketch; to rebuild the PDFs, pandoc and
 
 `F1_Yin_writeup.pdf` and `F1_Yin_slides.pdf` are the submitted files. They are byte-identical copies
 of the build outputs `final_thermal_transport_analysis.pdf` and `f1_slides/F1_slides.pdf`, made by
-`tools/finalize_f1.py`, which also fills in the cited commit.
+`tools/finalize_f1.py`, which also fills in the cited commit. That commit, `499d320`, is tagged
+`f1-frozen-analysis` (final analysis completed).
 
 ---
 

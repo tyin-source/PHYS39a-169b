@@ -199,14 +199,14 @@ condition}\label{the-instrument-how-modules-18-create-and-measure-the-boundary-c
 \hypertarget{hardware-and-signal-chain}{%
 \subsubsection{1.1 Hardware and signal chain}\label{hardware-and-signal-chain}}
 
-\includegraphics[width=0.95\textwidth,height=\textheight]{../figures/module_08/final/final_apparatus_chain.png}
+\includegraphics[width=1\textwidth,height=\textheight]{../figures/module_08/final/final_apparatus_chain.png}
 
 \textbf{Figure 1 --- Instrument and control chain.} The Python GUI sends settings and a heartbeat;
 the Arduino computes the setpoint and the PI command once per record and drives the TEC through the
 H-bridge; six thermistors are read every second and returned as DATA records that the GUI saves. The
 rod stands vertically on the TEC.
 
-\includegraphics[width=0.62\textwidth,height=\textheight]{../figures/module_08/final/final_apparatus_photo.png}
+\includegraphics[width=0.8\textwidth,height=\textheight]{../figures/module_08/final/final_apparatus_photo.png}
 
 \textbf{Figure 2 --- The apparatus} (photograph from Module 7). In Module 7 the rod thermistors sat
 in holes 1, 5, 7, 8, 9; for Module 8 T2--T5 moved to holes 3, 5, 6, 7 (x = 2.4--10.2 cm), with the
@@ -285,7 +285,7 @@ m⁻¹, \(mL\) = 1.32 \\
 8 & Angstrom method & this report \\
 \end{longtable}
 
-\includegraphics[width=0.88\textwidth,height=\textheight]{../figures/module_08/final/final_instrument_history.png}
+\includegraphics[width=1\textwidth,height=\textheight]{../figures/module_08/final/final_instrument_history.png}
 
 \textbf{Figure 3 --- From the TEC to the rod (Modules 4--7), redrawn from the original data}
 (\texttt{data/history/}, copied from the module repositories). (a) Open-loop steady temperature
@@ -298,7 +298,7 @@ cannot separate \(k\) from \(h\). This is why Module 8 uses a temperature wave.
 \hypertarget{boundary-control-in-module-8}{%
 \subsubsection{1.3 Boundary control in Module 8}\label{boundary-control-in-module-8}}
 
-\includegraphics[width=0.66\textwidth,height=\textheight]{../figures/module_08/control_s18_3_7_comparison_groups.png}
+\includegraphics[width=1\textwidth,height=\textheight]{../figures/module_08/control_s18_3_7_comparison_groups.png}
 
 \textbf{Figure 4 --- Boundary control} (Module 8, S18.3--S18.7;
 \texttt{data/module\_08/intervals\_control.csv}). Settled TEC response over three cycles, minus its
@@ -376,7 +376,7 @@ loss-free limit) are in the notes, \texttt{docs/module\_notes/module\_08\_angstr
 \hypertarget{from-temperatures-to-q-and-q}{%
 \subsection{3. From temperatures to q and q'}\label{from-temperatures-to-q-and-q}}
 
-\includegraphics[width=0.68\textwidth,height=\textheight]{../figures/module_08/angstrom_p300_fits.png}
+\includegraphics[width=1\textwidth,height=\textheight]{../figures/module_08/angstrom_p300_fits.png}
 
 \textbf{Figure 6 --- From the 300 s record to q and q'} (interval 2108--3907 s, 6 cycles). Top: last
 three cycles, data (markers) and common-time sine fits (lines). Middle: fit residuals over the whole
@@ -445,7 +445,7 @@ Model
 (\texttt{data/module\_08/analysis/angstrom\_production.csv}). These uncertainties include the ±1.3
 mm positions period by period; Section 4 propagates them properly as an error common to all periods.
 
-\includegraphics[width=0.8\textwidth,height=\textheight]{../figures/module_08/a5/a5_fig3_spatial_fits.png}
+\includegraphics[width=1\textwidth,height=\textheight]{../figures/module_08/a5/a5_fig3_spatial_fits.png}
 
 \textbf{Figure 7 --- Spatial fits at all five periods.} (a) \(\ln B\), unwrapped phase, and mean
 against position with the model used and the residuals; horizontal bars ±1.3 mm. (b) \(\kappa\) and
@@ -553,7 +553,7 @@ positions dominate \(k\): both slopes scale with the sensor coordinates, and
 stretch of the coordinates changes \(q^2\) and \(q'^2\) together and cancels in
 \(\kappa(q^2-q'^2)\).
 
-\includegraphics[width=0.82\textwidth,height=\textheight]{../figures/module_08/final_k_h_mc.png}
+\includegraphics[width=1\textwidth,height=\textheight]{../figures/module_08/final_k_h_mc.png}
 
 \textbf{Figure 8 --- Monte Carlo distributions of k and h.} Left: \(k\) with typical values for 6061
 in three tempers {[}3{]}; the course rod is 6061-T6. Right: \(h\) with the range expected in still
@@ -610,13 +610,17 @@ the TEC--rod contact (Section 1.3) attenuates slow oscillations less; the fits u
 correction also grows with period (below) but stays under 4 \% at T5, against a 26 \% rise in
 \(B_5/B_1\): the change with period is the physics of the wave, not an artefact of the finite rod.
 
-\textbf{Frequency consistency.} \(\kappa\) is independent of period, as it must be: at fixed
-positions the five values are 7.47--7.54 × 10⁻⁵ m²/s, \(\chi^2\) = 2.5 for 4 dof. \(\nu\) is not:
-3.2 ± 0.4 (100 s) and 2.25 ± 0.13 (200 s) against 1.87--2.04 at 300--500 s. At 100 s \(q\) and
-\(q'\) differ by only 5 \%, so \(\nu\) is a small difference of two large numbers: a 1 s difference
-between the time constants of two probes shifts one phase by \(\omega\cdot1\ \mathrm{s}\) = 0.063
-rad, which changes \(q'\) by 2.5 \% and \(\nu\) by about 50 \% but \(\kappa\) by only 2 \%. The
-excess is counted in the uncertainty (Section 4) and discussed in Section 7.
+\textbf{Frequency consistency.} \(\kappa\) is independent of period, as it must be. Fitted with
+statistical weights at the nominal positions (the fits that the Monte Carlo of Section 4 repeats
+with drawn positions), the five values are 7.47--7.54 × 10⁻⁵ m²/s, \(\chi^2\) = 2.5 for 4 dof. Table
+1 also weights each point by the ±1.3 mm position term, which moves \(\kappa\) by at most 1.7 \% and
+\(\nu\) by at most 10 \%, within its uncertainties. With statistical weights, \(\nu\) is not
+independent of period: 3.2 ± 0.4 (100 s) and 2.25 ± 0.13 (200 s) against 1.87--2.04 at 300--500 s.
+At 100 s \(q\) and \(q'\) differ by only 5 \%, so \(\nu\) is a small difference of two large
+numbers: a 1 s difference between the time constants of two probes shifts one phase by
+\(\omega\cdot1\ \mathrm{s}\) = 0.063 rad, which changes \(q'\) by 2.5 \% and \(\nu\) by about 50 \%
+but \(\kappa\) by only 2 \%. The excess is counted in the uncertainty (Section 4) and discussed in
+Section 7.
 
 \textbf{Reconstruction and residuals.}
 
