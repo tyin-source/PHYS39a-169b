@@ -308,6 +308,17 @@ stationary fin, 4.90 ± 0.04 m⁻¹. Converted to a heat-transfer coefficient wi
 $h_\mathrm{stat}=m^2kd/4$ = **14.1 ± 0.6 W m⁻² K⁻¹**, against 15.3 ± 0.6 from the oscillation
 (1.4σ). Two different parts of the signal give the same side loss.
 
+**What changes with period.** A longer period lowers $\omega$; because $2qq'=\omega/\kappa$, both $q$
+and $q'$ fall (Table 1), so the wave decays more slowly and lags less per unit length. From 300 s to
+500 s, $B_5/B_1$ rises from 0.28 to 0.35 and the T1–T5 lag falls from 1.14 to 0.88 rad, although as
+a time delay it grows from 55 s to 70 s. At the same time $q/q'$ grows from 1.09 to 1.17, so
+$\nu\propto q^2-q'^2$ is better determined at long periods. T1's own amplitude rises from 7.26 to
+8.43 °C at the same 16 °C setpoint amplitude, because the TEC–rod contact (Section 1.3) attenuates
+slow oscillations less; the fits use only how $\ln B$ and $\phi$ change along $x$, so this does not
+enter $\kappa$ or $\nu$. The tip correction also grows with period (below) but stays under 4 % at
+T5, against a 26 % rise in $B_5/B_1$: the change with period is the physics of the wave, not an
+artefact of the finite rod.
+
 **Frequency consistency.** $\kappa$ is independent of period, as it must be: at fixed positions
 the five values are 7.47–7.54 × 10⁻⁵ m²/s, $\chi^2$ = 2.5 for 4 dof. $\nu$ is not: 3.2 ± 0.4
 (100 s) and 2.25 ± 0.13 (200 s) against 1.87–2.04 at 300–500 s. At 100 s $q$ and $q'$ differ by
@@ -461,4 +472,5 @@ they came from: `data/history/README.md`.
 I built and wired the instrument, ran every measurement, chose the sensor layout and the analysis
 decisions recorded in the notes, and checked the results against the analysis outputs. Claude Code
 (an AI coding assistant) wrote the Arduino sketch extensions, the GUI, the analysis, Monte Carlo,
-and simulation code, and the figures, and drafted this write-up from my notes and results.
+and simulation code, and the figures, and drafted this write-up and the slides from my notes and
+results.

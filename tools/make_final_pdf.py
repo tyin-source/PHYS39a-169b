@@ -64,7 +64,12 @@ def main():
                         "--from", "markdown+pipe_tables+tex_math_dollars",
                         "--metadata", f"title={title}", "--metadata", f"author={author}",
                         "--metadata", f"date={date}",
-                        "-V", "mainfont=DejaVu Serif", "-V", "monofont=DejaVu Sans Mono",
+                        # fonts by file name (TeX Live's dejavu package), so the .tex also
+                        # builds on Overleaf and MacTeX; the italic file sets \emph
+                        "-V", "mainfont=DejaVuSerif", "-V", "mainfontoptions=Extension=.ttf, "
+                        "UprightFont=*, BoldFont=*-Bold, ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic",
+                        "-V", "monofont=DejaVuSansMono", "-V", "monofontoptions=Extension=.ttf, "
+                        "UprightFont=*, BoldFont=*-Bold, ItalicFont=*-Oblique, BoldItalicFont=*-BoldOblique",
                         "-V", "geometry:margin=2cm", "-V", "fontsize=10pt",
                         "-V", "colorlinks=true", "-V", "linkcolor=blue", "-V", "urlcolor=blue",
                         "-H", str(hdr), "--columns=100"], check=True)
